@@ -14,3 +14,8 @@ avec nos propre sprites,disigne,histoire et mécanique
 - construction du projet C++ sur GitHub
 - validation de la direction artistique prévu
 - première ligne de code pour implémenter un système de sélection cadrillé
+- *En cour de production...*
+## Traveaux en cours et taches a faire:
+1. premier concepts arts
+2. 
+
